@@ -1,0 +1,17 @@
+{
+  "name": "naval-30days",
+  "version": "1.0.0",
+  "description": "Naval Ravikant 30天知识体系 · 自动生成并发布公众号图文",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test-day": "node -e \"const {generateDay}=require('./src/generate');generateDay(parseInt(process.argv[1])||1,'./output').then(ps=>console.log('生成完成:',ps))\" --",
+    "day": "node src/index.js"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
